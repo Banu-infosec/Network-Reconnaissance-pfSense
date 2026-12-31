@@ -90,6 +90,10 @@ The project focuses on network segmentation, service identification, security as
 
 9\. Configured and tested an ICMP firewall rule in pfSense.
 
+10\.Configured a pfSense LAN firewall rule to block TCP port 23 (Telnet) from Kali Linux (192.168.10.100) to Metasploitable 2 (192.168.20.101).
+
+11\.Verified the firewall rule using Nmap. Telnet port 23 changed from open before remediation to filtered after the rule was applied.
+
 
 
 \## Key Observations
